@@ -1,0 +1,23 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Generate Maven Quickstart",
+      "type": "process",
+      "command": "mvn",
+      "args": [
+        "-B",
+        "archetype:generate",
+        "-DarchetypeArtifactId=maven-archetype-quickstart",
+        "-DarchetypeGroupId=org.apache.maven.archetypes",
+        "-DarchetypeVersion=1.4",
+        "-DgroupId=com.cisprojects",
+        "-DartifactId=helloworld",
+        "-DinteractiveMode=false"
+      ],
+      "options": { "cwd": "D:\\javaprojects\\javaprojects\\src" }
+    }
+  ]
+}
